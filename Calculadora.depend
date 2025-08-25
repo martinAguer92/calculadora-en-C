@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1756155797 source:/home/martin/Escritorio/AGUERO_martin/Para github/Calculadora/main.c
+	<stdio.h>
+	<stdlib.h>
+
